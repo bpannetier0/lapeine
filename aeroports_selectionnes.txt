@@ -1,0 +1,87 @@
+COURT-MÉTRAGE : LA PEINE – REPÉRAGES AÉROPORTS – PRODUCTION : HAÏKU FILMS
+AÉROPORTS SÉLECTIONNÉS (SURLIGNÉS) – 16 plateformes
+
+======================================================================
+RÉGION : Auvergne-Rhône-Alpes (76)
+======================================================================
+  Isère (38)
+    • GRENOBLE ISERE (LFLS)  [LFLS]  – 37 espèce(s) observée(s) – trafic : 246 632 passagers (2024)  31e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFLS
+      Commentaire : OK
+
+  Loire (42)
+    • SAINT ETIENNE BOUTHEON (LFMH)  [LFMH]  – 34 espèce(s) observée(s) – pas de trafic commercial régulier
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFMH
+      Commentaire : OK
+
+  Puy-de-Dôme (63)
+    • CLERMONT FERRAND AUVERGNE (LFLC)  [LFLC]  – 34 espèce(s) observée(s) – trafic : 228 645 passagers (2024)  33e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFLC
+      Commentaire : OK
+
+  Rhône (69)
+    • LYON SAINT EXUPERY (LFLL)  [LFLL]  – 36 espèce(s) observée(s) – trafic : 10 463 678 passagers (2024)  5e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFLL
+      Commentaire : OK
+    • LYON BRON (LFLY)  [LFLY]  – 37 espèce(s) observée(s) – pas de trafic commercial régulier
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFLY
+      Commentaire : OK
+
+  Savoie (73)
+    • CHAMBERY AIX LES BAINS (LFLB)  [LFLB]  – 32 espèce(s) observée(s) – trafic : 177 384 passagers (2024)  35e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFLB
+      Commentaire : OK
+
+  Haute-Savoie (74)
+    • ANNECY MEYTHET (LFLP)  [LFLP]  – 32 espèce(s) observée(s) – pas de trafic commercial régulier
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFLP
+      Commentaire : OK
+
+======================================================================
+RÉGION : Nouvelle-Aquitaine (64)
+======================================================================
+  Charente-Maritime (17)
+    • LA ROCHELLE ILE DE RE (LFBH)  [LFBH]  – 42 espèce(s) observée(s) – trafic : 294 150 passagers (2024)  24e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFBH
+      Commentaire : OK
+    • ROYAN MEDIS (LFCY)  [LFCY]  – 42 espèce(s) observée(s) – pas de trafic commercial régulier
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFCY
+      Commentaire : OK
+
+  Dordogne (24)
+    • BERGERAC ROUMANIERE (LFBE)  [LFBE]  – 33 espèce(s) observée(s) – trafic : 246 556 passagers (2024)  32e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFBE
+      Commentaire : OK
+
+  Gironde (33)
+    • BORDEAUX MERIGNAC (LFBD)  [LFBD]  – 35 espèce(s) observée(s) – trafic : 6 593 994 passagers (2024)  9e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFBD
+      Commentaire : OK
+
+  Lot-et-Garonne (47)
+    • AGEN LA GARENNE (LFBA)  [LFBA]  – 30 espèce(s) observée(s) – trafic : 35 108 passagers (2011)  41e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFBA
+      Commentaire : OK
+
+  Haute-Vienne (87)
+    • LIMOGES BELLEGARDE (LFBL)  [LFBL]  – 32 espèce(s) observée(s) – trafic : 265 962 passagers (2024)  29e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFBL
+      Commentaire : OK
+
+======================================================================
+RÉGION : Provence-Alpes-Côte d'Azur (33)
+======================================================================
+  Alpes-Maritimes (06)
+    • NICE COTE D'AZUR (LFMN)  [LFMN]  – 26 espèce(s) observée(s) – trafic : 14 763 753 passagers (2024)  3e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFMN
+      Commentaire : OK
+
+  Bouches-du-Rhône (13)
+    • MARSEILLE PROVENCE (LFML)  [LFML]  – 36 espèce(s) observée(s) – trafic : 11 167 485 passagers (2024)  4e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFML
+      Commentaire : OK
+
+  Var (83)
+    • HYERES LE PALYVESTRE (LFTH)  [LFTH]  – 34 espèce(s) observée(s) – trafic : 292 047 passagers (2024)  25e aéroport français
+      Fiche PIAF : https://piaf.stac.aviation-civile.gouv.fr/airports/LFTH
+      Commentaire : OK !
